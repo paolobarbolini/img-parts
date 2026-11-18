@@ -1,7 +1,7 @@
 [package]
 name = "img-parts-image-rs-example"
 version = "0.0.0"
-authors = ["Paolo Barbolini <paolo@paolo565.org>"]
+authors = ["Paolo Barbolini <paolo@paolobarbolini.it>"]
 description = "Example that converts images using the image crate while keeping the original ICCP and EXIF metadata"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/paolobarbolini/img-parts"
